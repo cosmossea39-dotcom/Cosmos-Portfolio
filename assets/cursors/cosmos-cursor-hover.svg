@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 18 18">
+  <g transform="rotate(22.5 9 9)" stroke="#d9d7ff" stroke-width=".38" stroke-linejoin="round" opacity=".88">
+    <path fill="#938de0" d="M9 8.6C7.82 7.32 7.45 5.62 9 3.95C10.55 5.62 10.18 7.32 9 8.6Z"/>
+    <path fill="#7b73cd" transform="rotate(45 9 9)" d="M9 8.6C7.82 7.32 7.45 5.62 9 3.95C10.55 5.62 10.18 7.32 9 8.6Z"/>
+    <path fill="#9a94e5" transform="rotate(90 9 9)" d="M9 8.6C7.82 7.32 7.45 5.62 9 3.95C10.55 5.62 10.18 7.32 9 8.6Z"/>
+    <path fill="#746cc8" transform="rotate(135 9 9)" d="M9 8.6C7.82 7.32 7.45 5.62 9 3.95C10.55 5.62 10.18 7.32 9 8.6Z"/>
+    <path fill="#938de0" transform="rotate(180 9 9)" d="M9 8.6C7.82 7.32 7.45 5.62 9 3.95C10.55 5.62 10.18 7.32 9 8.6Z"/>
+    <path fill="#7b73cd" transform="rotate(225 9 9)" d="M9 8.6C7.82 7.32 7.45 5.62 9 3.95C10.55 5.62 10.18 7.32 9 8.6Z"/>
+    <path fill="#9a94e5" transform="rotate(270 9 9)" d="M9 8.6C7.82 7.32 7.45 5.62 9 3.95C10.55 5.62 10.18 7.32 9 8.6Z"/>
+    <path fill="#746cc8" transform="rotate(315 9 9)" d="M9 8.6C7.82 7.32 7.45 5.62 9 3.95C10.55 5.62 10.18 7.32 9 8.6Z"/>
+  </g>
+  <circle cx="9" cy="9" r="1.55" fill="#f3e1a4" stroke="#fff2c6" stroke-width=".38"/>
+</svg>

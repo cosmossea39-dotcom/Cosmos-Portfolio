@@ -1,0 +1,1068 @@
+#cosmosgraph-experience {
+  --cg-bg: #06111c;
+  --cg-panel: rgba(10, 25, 39, 0.82);
+  --cg-panel-strong: rgba(9, 22, 35, 0.96);
+  --cg-line: rgba(157, 196, 214, 0.2);
+  --cg-line-bright: rgba(178, 219, 235, 0.48);
+  --cg-ink: #e8f0f2;
+  --cg-muted: #9db1ba;
+  --cg-faint: #708791;
+  --cg-blue: #89c5de;
+  --cg-blue-bright: #c3e7f3;
+  --cg-warm: #d6b983;
+  --cg-green: #9ccab4;
+  --cg-radius: 18px;
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto;
+  color: var(--cg-ink);
+}
+
+#cosmosgraph-experience,
+#cosmosgraph-experience * {
+  box-sizing: border-box;
+}
+
+#cosmosgraph-experience p {
+  color: var(--cg-muted);
+  font-size: 15px;
+  line-height: 1.82;
+}
+
+#cosmosgraph-experience h2,
+#cosmosgraph-experience h3,
+#cosmosgraph-experience h4,
+#cosmosgraph-experience strong {
+  color: inherit;
+}
+
+#cosmosgraph-experience button,
+#cosmosgraph-experience a {
+  font-family: var(--font-body);
+}
+
+#cosmosgraph-experience button {
+  color: inherit;
+}
+
+#cosmosgraph-experience :focus-visible {
+  outline: 2px solid var(--cg-blue-bright);
+  outline-offset: 4px;
+}
+
+#cosmosgraph-experience .cg-page-head {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 36px;
+  align-items: end;
+  padding: 18px 0 30px;
+  border-bottom: 1px solid var(--cg-line);
+}
+
+#cosmosgraph-experience .cg-page-head::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  width: 31%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--cg-blue));
+}
+
+#cosmosgraph-experience .cg-eyebrow,
+#cosmosgraph-experience .cg-kicker,
+#cosmosgraph-experience .cg-card-meta,
+#cosmosgraph-experience .cg-facts dt,
+#cosmosgraph-experience .cg-map-node small,
+#cosmosgraph-experience .cg-filter button {
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+
+#cosmosgraph-experience .cg-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin: 0 0 13px;
+  color: var(--cg-blue);
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+#cosmosgraph-experience .cg-eyebrow::before {
+  content: "";
+  width: 27px;
+  height: 1px;
+  background: var(--cg-blue);
+  box-shadow: 0 0 12px rgba(137, 197, 222, 0.7);
+}
+
+#cosmosgraph-experience .cg-page-head h2 {
+  margin: 0;
+  color: var(--cg-ink);
+  font: 400 clamp(42px, 7vw, 76px)/0.94 var(--font-display);
+  letter-spacing: 0.035em;
+}
+
+#cosmosgraph-experience .cg-page-head h2 span {
+  color: var(--cg-blue);
+}
+
+#cosmosgraph-experience .cg-page-intro {
+  max-width: 620px;
+  margin: 18px 0 0;
+  color: var(--cg-muted);
+}
+
+#cosmosgraph-experience .cg-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+  margin: 0;
+}
+
+#cosmosgraph-experience .cg-actions .resource-link {
+  min-height: 42px;
+  padding: 10px 15px;
+  border-color: var(--cg-line-bright);
+  background: rgba(17, 39, 57, 0.6);
+  color: var(--cg-ink);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition:
+    transform 220ms ease,
+    border-color 220ms ease,
+    background 220ms ease;
+}
+
+#cosmosgraph-experience .cg-actions .resource-link:hover {
+  transform: translateY(-2px);
+  border-color: var(--cg-blue-bright);
+  background: rgba(29, 58, 79, 0.88);
+}
+
+#cosmosgraph-experience .cg-actions .resource-link.cg-primary {
+  border-color: rgba(180, 224, 239, 0.66);
+  background: linear-gradient(135deg, rgba(69, 121, 145, 0.62), rgba(28, 60, 82, 0.78));
+}
+
+#cosmosgraph-experience .cg-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 0.86fr) minmax(360px, 1.14fr);
+  gap: clamp(24px, 4vw, 48px);
+  align-items: center;
+  min-height: 440px;
+  padding: clamp(34px, 5vw, 58px) 0;
+  overflow: hidden;
+}
+
+#cosmosgraph-experience .cg-hero::before {
+  content: "";
+  position: absolute;
+  inset: 7% 31% 2% -12%;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 44% 46%, rgba(84, 143, 167, 0.2), transparent 38%),
+    radial-gradient(circle at 70% 26%, rgba(202, 174, 120, 0.08), transparent 28%);
+  filter: blur(24px);
+  pointer-events: none;
+}
+
+#cosmosgraph-experience .cg-hero-copy {
+  position: relative;
+  z-index: 1;
+  animation: cg-rise 700ms cubic-bezier(0.2, 0.72, 0.2, 1) both;
+}
+
+#cosmosgraph-experience .cg-kicker {
+  margin: 0 0 13px;
+  color: var(--cg-warm);
+  font-size: 9px;
+}
+
+#cosmosgraph-experience .cg-hero h3 {
+  max-width: 490px;
+  margin: 0 0 17px;
+  color: var(--cg-ink);
+  font: 400 clamp(30px, 4.2vw, 51px)/1.13 var(--font-display);
+  letter-spacing: 0.02em;
+}
+
+#cosmosgraph-experience .cg-hero-copy > p:not(.cg-kicker) {
+  max-width: 480px;
+  margin: 0;
+}
+
+#cosmosgraph-experience .cg-hero-stats {
+  display: flex;
+  gap: 26px;
+  margin-top: 27px;
+  padding-top: 20px;
+  border-top: 1px solid var(--cg-line);
+}
+
+#cosmosgraph-experience .cg-hero-stats span {
+  display: grid;
+  gap: 4px;
+}
+
+#cosmosgraph-experience .cg-hero-stats strong {
+  font: 400 24px/1 var(--font-display);
+  color: var(--cg-blue-bright);
+}
+
+#cosmosgraph-experience .cg-hero-stats small {
+  color: var(--cg-faint);
+  font-size: 9px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+#cosmosgraph-experience .cg-map {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  aspect-ratio: 1.38;
+  min-height: 340px;
+  border: 1px solid var(--cg-line);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(26, 61, 79, 0.34), transparent 44%),
+    radial-gradient(circle at 18% 22%, rgba(155, 202, 219, 0.5) 0 1px, transparent 1.8px),
+    radial-gradient(circle at 73% 17%, rgba(197, 223, 233, 0.58) 0 1px, transparent 1.8px),
+    radial-gradient(circle at 83% 69%, rgba(155, 202, 219, 0.5) 0 1px, transparent 1.8px),
+    radial-gradient(circle at 29% 79%, rgba(218, 231, 234, 0.42) 0 1px, transparent 1.8px),
+    radial-gradient(circle at 58% 83%, rgba(155, 202, 219, 0.46) 0 1px, transparent 1.8px),
+    radial-gradient(circle at 50% 48%, #0b2030, #050e18 74%);
+  box-shadow:
+    inset 0 0 70px rgba(0, 0, 0, 0.52),
+    0 24px 60px rgba(0, 0, 0, 0.22);
+  isolation: isolate;
+  animation: cg-rise 900ms 80ms cubic-bezier(0.2, 0.72, 0.2, 1) both;
+}
+
+#cosmosgraph-experience .cg-map::before,
+#cosmosgraph-experience .cg-map::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  border: 1px solid rgba(150, 199, 220, 0.19);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+#cosmosgraph-experience .cg-map::before {
+  width: 64%;
+  height: 64%;
+}
+
+#cosmosgraph-experience .cg-map::after {
+  width: 82%;
+  height: 82%;
+  border-style: dashed;
+  opacity: 0.55;
+  animation: cg-map-spin 52s linear infinite;
+}
+
+#cosmosgraph-experience .cg-map-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+#cosmosgraph-experience .cg-map-lines path {
+  fill: none;
+  stroke: rgba(147, 201, 222, 0.3);
+  stroke-width: 0.75;
+  stroke-dasharray: 4 6;
+  animation: cg-line-flow 14s linear infinite;
+}
+
+#cosmosgraph-experience .cg-map-lines circle {
+  fill: rgba(197, 229, 240, 0.65);
+  filter: drop-shadow(0 0 5px rgba(143, 209, 232, 0.75));
+}
+
+#cosmosgraph-experience .cg-map-core {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: clamp(112px, 17vw, 148px);
+  aspect-ratio: 1;
+  border: 1px solid rgba(174, 220, 236, 0.44);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background:
+    radial-gradient(circle at 36% 29%, rgba(156, 211, 229, 0.25), transparent 23%),
+    radial-gradient(circle, #16384b, #091827 68%);
+  box-shadow:
+    0 0 28px rgba(100, 173, 202, 0.18),
+    inset -9px -13px 26px rgba(0, 0, 0, 0.32);
+  text-align: center;
+}
+
+#cosmosgraph-experience .cg-map-core span {
+  color: var(--cg-blue-bright);
+  font: italic 11px/1.2 var(--font-display);
+  letter-spacing: 0.12em;
+}
+
+#cosmosgraph-experience .cg-map-core strong {
+  font: 22px/1.1 var(--font-display);
+  letter-spacing: 0.06em;
+}
+
+#cosmosgraph-experience .cg-map-core small {
+  color: var(--cg-faint);
+  font-size: 8px;
+  letter-spacing: 0.1em;
+}
+
+#cosmosgraph-experience .cg-map-node {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-areas:
+    "symbol label"
+    "symbol count";
+  column-gap: 9px;
+  align-items: center;
+  min-width: 106px;
+  padding: 8px 10px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: rgba(5, 16, 26, 0.64);
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  text-align: left;
+  transition:
+    border-color 200ms ease,
+    background 200ms ease,
+    transform 200ms ease;
+}
+
+#cosmosgraph-experience .cg-map-node:hover,
+#cosmosgraph-experience .cg-map-node.is-active {
+  border-color: rgba(169, 217, 235, 0.5);
+  background: rgba(19, 43, 59, 0.9);
+  transform: translate(-50%, -50%) scale(1.04);
+}
+
+#cosmosgraph-experience .cg-node-symbol {
+  grid-area: symbol;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border: 1px solid rgba(165, 211, 228, 0.4);
+  border-radius: 50%;
+  color: var(--cg-blue-bright);
+  font: 15px/1 var(--font-display);
+  box-shadow: 0 0 13px rgba(122, 192, 217, 0.18);
+}
+
+#cosmosgraph-experience .cg-map-node strong {
+  grid-area: label;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+#cosmosgraph-experience .cg-map-node small {
+  grid-area: count;
+  margin-top: 2px;
+  color: var(--cg-faint);
+  font-size: 7px;
+  line-height: 1;
+}
+
+#cosmosgraph-experience .cg-map-node.galaxy {
+  --x: 23%;
+  --y: 23%;
+}
+
+#cosmosgraph-experience .cg-map-node.star {
+  --x: 77%;
+  --y: 24%;
+}
+
+#cosmosgraph-experience .cg-map-node.planet {
+  --x: 78%;
+  --y: 75%;
+}
+
+#cosmosgraph-experience .cg-map-node.nebula {
+  --x: 23%;
+  --y: 76%;
+}
+
+#cosmosgraph-experience .cg-catalog {
+  padding-top: 16px;
+}
+
+#cosmosgraph-experience .cg-section-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: end;
+  padding: 23px 0 20px;
+  border-top: 1px solid var(--cg-line);
+}
+
+#cosmosgraph-experience .cg-section-head h3 {
+  margin: 4px 0 0;
+  font: 400 clamp(25px, 3vw, 35px)/1.15 var(--font-display);
+}
+
+#cosmosgraph-experience .cg-filter-status {
+  margin: 0 0 2px;
+  color: var(--cg-faint);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+}
+
+#cosmosgraph-experience .cg-filter {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 7px;
+  overflow-x: auto;
+  padding: 0 0 19px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(147, 201, 222, 0.28) transparent;
+}
+
+#cosmosgraph-experience .cg-filter button {
+  flex: none;
+  padding: 9px 12px;
+  border: 1px solid var(--cg-line);
+  border-radius: 999px;
+  background: rgba(8, 22, 35, 0.52);
+  color: var(--cg-muted);
+  font-size: 9px;
+  cursor: pointer;
+  transition:
+    color 180ms ease,
+    border-color 180ms ease,
+    background 180ms ease;
+}
+
+#cosmosgraph-experience .cg-filter button span {
+  margin-left: 5px;
+  color: var(--cg-faint);
+}
+
+#cosmosgraph-experience .cg-filter button:hover,
+#cosmosgraph-experience .cg-filter button[aria-pressed="true"] {
+  border-color: rgba(166, 216, 234, 0.55);
+  background: rgba(27, 58, 77, 0.76);
+  color: var(--cg-blue-bright);
+}
+
+#cosmosgraph-experience .cg-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+#cosmosgraph-experience .cg-catalog.is-updating .cg-card:not([hidden]) {
+  animation: cg-card-in 360ms ease both;
+}
+
+#cosmosgraph-experience .cg-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--cg-line);
+  border-radius: 14px;
+  background: var(--cg-panel);
+  color: var(--cg-ink);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    transform 280ms cubic-bezier(0.2, 0.7, 0.2, 1),
+    border-color 280ms ease,
+    box-shadow 280ms ease;
+}
+
+#cosmosgraph-experience .cg-card:hover {
+  z-index: 1;
+  border-color: rgba(170, 218, 236, 0.47);
+  box-shadow: 0 20px 38px rgba(0, 0, 0, 0.24);
+  transform: translateY(-5px);
+}
+
+#cosmosgraph-experience .cg-card.is-active {
+  border-color: rgba(178, 225, 242, 0.75);
+  box-shadow:
+    0 0 0 1px rgba(148, 207, 229, 0.12),
+    0 16px 42px rgba(0, 0, 0, 0.24);
+}
+
+#cosmosgraph-experience .cg-card-media {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.33;
+  overflow: hidden;
+  border-bottom: 1px solid var(--cg-line);
+  background:
+    radial-gradient(circle at 25% 31%, rgba(168, 217, 234, 0.6) 0 1px, transparent 2px),
+    radial-gradient(circle at 72% 48%, rgba(168, 217, 234, 0.4) 0 1px, transparent 2px),
+    radial-gradient(circle, #10293a, #06111c);
+}
+
+#cosmosgraph-experience .cg-card-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(180deg, transparent 56%, rgba(3, 10, 17, 0.52));
+  pointer-events: none;
+}
+
+#cosmosgraph-experience .cg-media-shell {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 24% 34%, rgba(181, 222, 235, 0.6) 0 1px, transparent 2px),
+    radial-gradient(circle at 71% 29%, rgba(181, 222, 235, 0.46) 0 1px, transparent 2px),
+    radial-gradient(circle at 59% 74%, rgba(181, 222, 235, 0.35) 0 1px, transparent 2px),
+    radial-gradient(circle at 28% 72%, rgba(181, 222, 235, 0.42) 0 1px, transparent 2px),
+    radial-gradient(circle, #173449, #07131f 72%);
+}
+
+#cosmosgraph-experience .cg-media-shell img {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.015);
+  transition:
+    opacity 520ms ease,
+    transform 700ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+#cosmosgraph-experience .cg-card:hover .cg-media-shell img {
+  transform: scale(1.055);
+}
+
+#cosmosgraph-experience .cg-media-shell.is-loaded img {
+  opacity: 1;
+}
+
+#cosmosgraph-experience .cg-media-shell.is-error img {
+  display: none;
+}
+
+#cosmosgraph-experience .cg-image-fallback {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  padding: 24px;
+  color: var(--cg-blue-bright);
+  font: 14px/1.45 var(--font-display);
+  text-align: center;
+}
+
+#cosmosgraph-experience .cg-image-fallback small {
+  color: var(--cg-faint);
+  font: 9px/1.5 var(--font-body);
+  letter-spacing: 0.08em;
+}
+
+#cosmosgraph-experience .cg-fallback-error {
+  display: none;
+}
+
+#cosmosgraph-experience .cg-media-shell.is-error .cg-fallback-loading {
+  display: none;
+}
+
+#cosmosgraph-experience .cg-media-shell.is-error .cg-fallback-error {
+  display: block;
+}
+
+#cosmosgraph-experience .cg-media-shell.is-error .cg-fallback-error small {
+  display: block;
+  margin-top: 6px;
+}
+
+#cosmosgraph-experience .cg-card-index {
+  position: absolute;
+  top: 10px;
+  left: 11px;
+  z-index: 3;
+  padding: 5px 7px;
+  border: 1px solid rgba(162, 207, 224, 0.34);
+  border-radius: 5px;
+  background: rgba(4, 13, 22, 0.72);
+  color: rgba(223, 239, 243, 0.86);
+  font-size: 8px;
+  letter-spacing: 0.13em;
+}
+
+#cosmosgraph-experience .cg-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 15px 15px 16px;
+}
+
+#cosmosgraph-experience .cg-card-meta {
+  color: var(--cg-blue);
+  font-size: 8px;
+}
+
+#cosmosgraph-experience .cg-card-body strong {
+  margin: 8px 0 8px;
+  font: 400 21px/1.2 var(--font-display);
+  letter-spacing: 0.015em;
+}
+
+#cosmosgraph-experience .cg-card-desc {
+  flex: 1;
+  color: var(--cg-muted);
+  font-size: 12px;
+  line-height: 1.62;
+}
+
+#cosmosgraph-experience .cg-card-source {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(157, 196, 214, 0.12);
+  color: var(--cg-faint);
+  font-size: 9px;
+  line-height: 1.45;
+}
+
+#cosmosgraph-experience .cg-detail {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(300px, 0.92fr) minmax(0, 1.08fr);
+  gap: clamp(24px, 4vw, 46px);
+  align-items: stretch;
+  margin-top: 36px;
+  padding: clamp(18px, 2.6vw, 28px);
+  overflow: hidden;
+  border: 1px solid rgba(157, 196, 214, 0.23);
+  border-radius: var(--cg-radius);
+  background:
+    linear-gradient(135deg, rgba(16, 39, 56, 0.82), rgba(7, 19, 31, 0.91)),
+    var(--cg-panel-strong);
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.2);
+  scroll-margin-top: 30px;
+}
+
+#cosmosgraph-experience .cg-detail::before {
+  content: "";
+  position: absolute;
+  top: -150px;
+  right: -120px;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(91, 165, 194, 0.13), transparent 68%);
+  pointer-events: none;
+}
+
+#cosmosgraph-experience .cg-detail.is-refreshing .cg-detail-copy >
+  :not(.cg-detail-nav) {
+  animation: cg-detail-in 320ms ease both;
+}
+
+#cosmosgraph-experience .cg-detail.is-refreshing .cg-detail-media {
+  animation: cg-detail-in 420ms ease both;
+}
+
+#cosmosgraph-experience .cg-detail-media {
+  position: relative;
+  min-height: 330px;
+  overflow: hidden;
+  border: 1px solid var(--cg-line);
+  border-radius: 13px;
+  background: #06111c;
+}
+
+#cosmosgraph-experience .cg-detail-media .cg-media-shell {
+  position: absolute;
+  inset: 0;
+}
+
+#cosmosgraph-experience .cg-detail-media img {
+  object-fit: cover;
+}
+
+#cosmosgraph-experience .cg-detail-caption {
+  position: absolute;
+  z-index: 3;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  padding: 10px 11px;
+  border: 1px solid rgba(169, 211, 227, 0.16);
+  border-radius: 8px;
+  background: rgba(4, 12, 20, 0.76);
+  color: rgba(223, 237, 241, 0.86);
+  font-size: 9px;
+  line-height: 1.5;
+  backdrop-filter: blur(8px);
+}
+
+#cosmosgraph-experience .cg-detail-copy {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  justify-content: center;
+  padding: 7px 0;
+}
+
+#cosmosgraph-experience .cg-detail-copy .cg-kicker {
+  margin-bottom: 8px;
+}
+
+#cosmosgraph-experience .cg-detail-copy h3 {
+  margin: 0 0 13px;
+  font: 400 clamp(28px, 4vw, 44px)/1.08 var(--font-display);
+  color: var(--cg-ink);
+}
+
+#cosmosgraph-experience .cg-detail-summary {
+  margin: 0 0 18px;
+  color: #b9cbd2 !important;
+}
+
+#cosmosgraph-experience .cg-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  margin: 0 0 18px;
+  border-top: 1px solid var(--cg-line);
+  border-left: 1px solid var(--cg-line);
+}
+
+#cosmosgraph-experience .cg-facts div {
+  min-width: 0;
+  padding: 10px 11px;
+  border-right: 1px solid var(--cg-line);
+  border-bottom: 1px solid var(--cg-line);
+}
+
+#cosmosgraph-experience .cg-facts dt {
+  color: var(--cg-faint);
+  font-size: 8px;
+}
+
+#cosmosgraph-experience .cg-facts dd {
+  margin: 5px 0 0;
+  color: var(--cg-ink);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+#cosmosgraph-experience .cg-detail-science {
+  margin: 0;
+  font-size: 13px !important;
+  line-height: 1.78 !important;
+}
+
+#cosmosgraph-experience .cg-detail-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 15px;
+  margin-top: 16px;
+}
+
+#cosmosgraph-experience .cg-detail-sources a {
+  color: var(--cg-blue);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+}
+
+#cosmosgraph-experience .cg-detail-sources a:hover {
+  color: var(--cg-blue-bright);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+#cosmosgraph-experience .cg-detail-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid var(--cg-line);
+}
+
+#cosmosgraph-experience .cg-detail-nav button {
+  padding: 7px 0;
+  border: 0;
+  background: transparent;
+  color: var(--cg-muted);
+  font-size: 10px;
+  cursor: pointer;
+}
+
+#cosmosgraph-experience .cg-detail-nav button:hover {
+  color: var(--cg-blue-bright);
+}
+
+#cosmosgraph-experience .cg-detail-position {
+  color: var(--cg-faint);
+  font-size: 9px;
+  letter-spacing: 0.13em;
+}
+
+#cosmosgraph-experience .cg-footnote {
+  display: flex;
+  justify-content: space-between;
+  gap: 22px;
+  align-items: center;
+  margin: 24px 0 8px;
+  padding-top: 18px;
+  border-top: 1px solid var(--cg-line);
+  color: var(--cg-faint);
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+#cosmosgraph-experience .cg-footnote a {
+  flex: none;
+  color: var(--cg-blue);
+  text-decoration: none;
+}
+
+#cosmosgraph-experience .cg-footnote a:hover {
+  color: var(--cg-blue-bright);
+}
+
+@keyframes cg-rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cg-card-in {
+  from {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cg-detail-in {
+  from {
+    opacity: 0.45;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cg-map-spin {
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@keyframes cg-line-flow {
+  to {
+    stroke-dashoffset: -100;
+  }
+}
+
+@media (max-width: 900px) {
+  #cosmosgraph-experience .cg-page-head {
+    grid-template-columns: 1fr;
+    gap: 23px;
+    align-items: start;
+  }
+
+  #cosmosgraph-experience .cg-actions {
+    justify-content: flex-start;
+  }
+
+  #cosmosgraph-experience .cg-hero {
+    grid-template-columns: minmax(0, 0.8fr) minmax(330px, 1.2fr);
+    min-height: 390px;
+  }
+
+  #cosmosgraph-experience .cg-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  #cosmosgraph-experience .cg-page-head h2 {
+    font-size: clamp(40px, 13vw, 62px);
+  }
+
+  #cosmosgraph-experience .cg-hero {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 38px 0 40px;
+  }
+
+  #cosmosgraph-experience .cg-map {
+    width: min(100%, 510px);
+    min-height: 330px;
+    margin: 0 auto;
+  }
+
+  #cosmosgraph-experience .cg-section-head {
+    align-items: start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  #cosmosgraph-experience .cg-detail {
+    grid-template-columns: 1fr;
+  }
+
+  #cosmosgraph-experience .cg-detail-media {
+    min-height: 0;
+    aspect-ratio: 1.2;
+  }
+
+  #cosmosgraph-experience .cg-footnote {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 9px;
+  }
+}
+
+@media (max-width: 540px) {
+  #cosmosgraph-experience .cg-page-head h2 {
+    font-size: clamp(35px, 11vw, 44px);
+    letter-spacing: 0.015em;
+    white-space: nowrap;
+  }
+
+  #cosmosgraph-experience .cg-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  #cosmosgraph-experience .cg-actions .resource-link {
+    width: 100%;
+  }
+
+  #cosmosgraph-experience .cg-map {
+    aspect-ratio: 1.04;
+    min-height: 354px;
+  }
+
+  #cosmosgraph-experience .cg-map-node {
+    min-width: 88px;
+    padding: 6px 7px;
+    column-gap: 6px;
+  }
+
+  #cosmosgraph-experience .cg-map-node.galaxy {
+    --x: 25%;
+    --y: 17%;
+  }
+
+  #cosmosgraph-experience .cg-map-node.star {
+    --x: 75%;
+    --y: 18%;
+  }
+
+  #cosmosgraph-experience .cg-map-node.planet {
+    --x: 77%;
+    --y: 82%;
+  }
+
+  #cosmosgraph-experience .cg-map-node.nebula {
+    --x: 23%;
+    --y: 81%;
+  }
+
+  #cosmosgraph-experience .cg-node-symbol {
+    width: 22px;
+    height: 22px;
+    font-size: 12px;
+  }
+
+  #cosmosgraph-experience .cg-map-core {
+    width: 98px;
+  }
+
+  #cosmosgraph-experience .cg-map-core strong {
+    font-size: 17px;
+  }
+
+  #cosmosgraph-experience .cg-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #cosmosgraph-experience .cg-card-media {
+    aspect-ratio: 1.45;
+  }
+
+  #cosmosgraph-experience .cg-facts {
+    grid-template-columns: 1fr;
+  }
+
+  #cosmosgraph-experience .cg-detail {
+    padding: 12px;
+  }
+
+  #cosmosgraph-experience .cg-detail-media {
+    aspect-ratio: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #cosmosgraph-experience,
+  #cosmosgraph-experience *,
+  #cosmosgraph-experience *::before,
+  #cosmosgraph-experience *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

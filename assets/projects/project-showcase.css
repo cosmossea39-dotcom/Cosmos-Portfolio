@@ -1,0 +1,75 @@
+/* Shared project tags for the three Projects entries. */
+#project-work .project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+#project-work .project-tags li {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 5px 10px;
+  border: 1px solid #405761;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.025);
+  color: #c7d7da;
+  font-family: var(--font-body);
+  font-size: 10px;
+  line-height: 1.4;
+  letter-spacing: 0.06em;
+}
+
+#project-work .resource-link {
+  min-height: 44px;
+  padding: 10px 14px;
+  border: 1px solid #405761;
+  border-radius: 0;
+  background: transparent;
+  color: #c7d7da;
+  font-size: 11px;
+}
+
+#project-work .stereo-work .cupt-cover img,
+#project-work .cosmosgraph-work .cupt-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  background: #0b1720;
+}
+
+#project-work .stereo-work .cupt-cover > a,
+#project-work .cosmosgraph-work .cupt-cover > a {
+  display: block;
+  cursor: zoom-in;
+}
+
+#project-work .project-overview-stacked {
+  display: block;
+}
+
+#project-work .project-overview-stacked .project-overview-copy {
+  max-width: 780px;
+}
+
+#project-work .project-screenshot-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+#project-work .project-screenshot-row .cupt-cover {
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  #project-work .project-screenshot-row {
+    grid-template-columns: 1fr;
+  }
+}
